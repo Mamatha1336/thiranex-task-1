@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>RAVIPATI MAMATHA</h1>
+    <p>Computer Science Engineer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a B.Tech final year student passionate about
+        Python, SQL, Web Development and Data Analytics.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <ul>
+        <li>Python</li>
+        <li>SQL</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    {% for project in projects %}
+        <div class="card">
+            <h3>{{ project[1] }}</h3>
+            <p>{{ project[2] }}</p>
+        </div>
+    {% endfor %}
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: mamatha@example.com</p>
+</section>
+
+</body>
+</html>
